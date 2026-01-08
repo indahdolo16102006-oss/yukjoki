@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(to bottom,#eae6ff2a,#09944e);
+color:#444;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(135deg,#4da9ff,#b93376);
+color:rgba(255, 255, 255, 0.795);
+text-align:center;
+padding:45px 15px 55px;
+border-bottom-left-radius:40px;
+border-bottom-right-radius:40px;
+}
+
+header h1{
+margin:0;
+font-size:26px;
+font-weight:700;
+}
+
+header p{
+margin:6px 0;
+font-size:14px;
+opacity:0.95;
+}
+
+/* NAV */
+nav{
+position:sticky;
+top:10px;
+z-index:10;
+display:flex;
+justify-content:space-around;
+background:rgba(255, 255, 255, 0.808);
+margin:-30px 15px 15px;
+padding:14px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(77, 124, 255, 0.25);
+}
+
+nav a{
+color:#ff4d4d;
+text-decoration:none;
+font-weight:600;
+font-size:13px;
+transition:.2s;
+}
+
+nav a:hover{
+color:#cc0000;
+}
+
+/* BOX */
+.box{
+background:rgba(255, 255, 255, 0.281);
+margin:18px;
+padding:26px 22px;
+border-radius:22px;
+box-shadow:0 10px 25px rgba(255,77,166,0.18);
+}
+
+.box h2{
+text-align:center;
+color:#ff4da6;
+margin-top:0;
+font-size:20px;
+}
+
+/* PROFILE */
+.profile{
+text-align:center;
+}
+
+.profile img{
+width:130px;
+height:130px;
+border-radius:50%;
+border:6px solid #ffd1e8;
+object-fit:cover;
+box-shadow:0 8px 18px rgba(0,0,0,.2);
+margin-bottom:10px;
+}
+
+.profile p{
+font-size:14px;
+line-height:1.7;
+}
+
+/* LIST */
+ul{
+padding-left:18px;
+font-size:14px;
+}
+
+ul li{
+margin:10px 0;
+}
+
+/* FORM */
+form{
+margin-top:10px;
+}
+
+input,select{
+width:100%;
+padding:14px;
+margin:10px 0;
+border-radius:14px;
+border:1px solid #ffb3d9;
+font-family:'Poppins',sans-serif;
+font-size:14px;
+}
+
+input:focus,select:focus{
+outline:none;
+border-color:#ff4da6;
+box-shadow:0 0 6px rgba(255,77,166,.5);
+}
+
+.label{
+font-size:13px;
+color:#ff4da6;
+font-weight:600;
+}
+
+.center{
+text-align:center;
+margin-top:10px;
+font-size:15px;
+}
+
+/* BUTTON */
+button{
+margin-top:10px;
+background:linear-gradient(to right,#ff4da6,#ff80bf);
+color:white;
+border:none;
+padding:15px;
+border-radius:40px;
+width:100%;
+font-weight:700;
+font-size:15px;
+cursor:pointer;
+box-shadow:0 8px 18px rgba(255,77,166,.4);
+transition:.2s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+/* ATURAN */
+#aturan h2{
+margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+background:#4ddbff;
+color:white;
+text-align:center;
+padding:14px;
+font-size:12px;
+margin-top:30px;
+border-top-left-radius:25px;
+border-top-right-radius:25px;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+header h1{font-size:22px}
+.box{margin:15px;padding:22px}
+}
